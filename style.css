@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f3f6fb;
+  color: #172033;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+form,
+.task-item {
+  margin: 16px 0;
+  padding: 18px;
+  border: 1px solid #d5dce7;
+  border-radius: 10px;
+  background: white;
+}
+
+label {
+  display: block;
+  margin: 12px 0 5px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aab5c5;
+  border-radius: 6px;
+  font: inherit;
+}
+
+button {
+  margin: 12px 6px 0 0;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #2457c5;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #17459f;
+}
+
+.task-title {
+  overflow-wrap: anywhere;
+}
+
+.task-description {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.task-status {
+  font-weight: bold;
+}
+
+.delete-task {
+  background: #a52b32;
+}
+
+#status-message {
+  min-height: 1.5em;
+}
+
+a {
+  color: #17459f;
+}
