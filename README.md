@@ -49,5 +49,6 @@ The application uses the public Supabase publishable key in `config.json`. It mu
 
 The application is deployed with GitHub Pages from the root of the `main` branch. Open the live application link above to use it; no installation or login is required.
 
+Screenshots below showing Adding,Completing,Deleting and editing tasks. 
 
 
