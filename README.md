@@ -49,9 +49,22 @@ The application uses the public Supabase publishable key in `config.json`. It mu
 
 The application is deployed with GitHub Pages from the root of the `main` branch. Open the live application link above to use it; no installation or login is required.
 
-Screenshots below showing Adding,Completing,Deleting and editing tasks. 
+Adding,Completing,Deleting and editing tasks. 
+## Screenshots
+
+![Screenshot 1](Screenshot%202026-11-29%20072939.png)
+![Screenshot 2](Screenshot%202026-11-29%20073146.png)
+![Screenshot 3](Screenshot%202026-11-29%20073247.png)
+![Screenshot 4](Screenshot%202026-11-29%20073256.png)
 
 
 ## Pull Request practice
 
 This change demonstrates the pull request workflow.
+
+![Merge request confirmation](merge%20request%20confirmation.png)
+![Merge request success](merge%20request%20success.png)
+![Merge request screenshot](merge%20request%281%29.png)
+
+
+
